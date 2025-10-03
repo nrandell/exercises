@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Armageddon VIIT Exercises</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        .category {
+            margin-bottom: 40px;
+        }
+        .category h2 {
+            text-align: center;
+            padding: 10px;
+            border-radius: 5px;
+            color: white;
+            margin-bottom: 20px;
+        }
+        .lower { background-color: #27ae60; } /* Green for Lower Body */
+        .upper { background-color: #3498db; } /* Blue for Upper Body */
+        .core { background-color: #e74c3c; } /* Red for Core */
+        .full { background-color: #f39c12; } /* Orange for Full-Body */
+        .exercise-card {
+            background: white;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            display: inline-block;
+            width: 300px;
+            vertical-align: top;
+            page-break-inside: avoid; /* Helps with printing */
+        }
+        .exercise-card h3 {
+            margin-top: 0;
+            color: inherit;
+        }
+        .exercise-card p {
+            margin: 10px 0;
+            line-height: 1.4;
+        }
+        .print-btn {
+            background: #34495e;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+            float: right;
+        }
+        .print-btn:hover {
+            background: #2c3e50;
+        }
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            .exercise-card, .exercise-card * {
+                visibility: visible;
+            }
+            .exercise-card {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                margin: 0;
+                box-shadow: none;
+                page-break-after: always;
+            }
+            .print-btn {
+                display: none;
+            }
+            .category h2 {
+                page-break-after: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Armageddon VIIT Exercises</h1>
+    <p style="text-align: center;">Color-coded by body area. Click "Print Card" on any exercise to print just that one.</p>
+
+    <div class="category">
+        <h2 class="lower">Lower Body Focus (12 Exercises)</h2>
+        <div class="exercise-card lower">
+            <h3>Plyometric Squats</h3>
+            <p>Squat down, explode up into a jump; land softly. (Scale: Regular squats.)</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card lower">
+            <h3>Lunge into Good Mornings</h3>
+            <p>Step into a lunge, then hinge at hips for a good morning; alternate legs.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card lower">
+            <h3>Curtsy Lunges</h3>
+            <p>Cross one leg behind the other into a lunge; add jumps for plyo version.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card lower">
+            <h3>Running Squats</h3>
+            <p>Squat low, then drive knees up alternately like running in place.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card lower">
+            <h3>Plyometric Lunges</h3>
+            <p>Jump-switch lunges mid-air; keep core tight.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card lower">
+            <h3>Isometric Squat with Prisoner Side Bends</h3>
+            <p>Hold a deep squat (hands behind head), bend side to side at the torso.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card lower">
+            <h3>Squat Jumps</h3>
+            <p>Explosive squat with a high jump; focus on soft landings.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card lower">
+            <h3>Walking Lunges</h3>
+            <p>Step forward into lunges, alternating legs across the floor.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card lower">
+            <h3>Reverse Lunges</h3>
+            <p>Step back into a lunge; great for balance and glutes.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card lower">
+            <h3>Wall Sit (Isometric Hold)</h3>
+            <p>Back against wall in squat position; hold and pulse if advanced.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card lower">
+            <h3>Running Squats</h3>
+            <p>Squat low, then alternate driving one knee high like a sprint; switch legs mid-move for speed.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card lower">
+            <h3>Squat Pulses into Jumps</h3>
+            <p>Hold a deep squat and pulse up/down 3-5 times, then explode into a jump; repeat.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+    </div>
+
+    <div class="category">
+        <h2 class="upper">Upper Body Focus (10 Exercises)</h2>
+        <div class="exercise-card upper">
+            <h3>Plyometric Wide/Narrow Push-Ups</h3>
+            <p>Alternate wide-grip and close-grip push-ups with a clap or hop at the top.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card upper">
+            <h3>Walkouts into Shoulder/Knee Taps</h3>
+            <p>From standing, walk hands out to plank, tap opposite shoulder or knee; walk back.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card upper">
+            <h3>Tricep Dips (Floor Variation)</h3>
+            <p>Hands behind on floor, dip hips down; elevate feet for intensity.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card upper">
+            <h3>Superman Crunches</h3>
+            <p>Lie face down, lift arms/legs like Superman, then crunch elbows to knees.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card upper">
+            <h3>Arm Circles (Forward/Backward)</h3>
+            <p>Extend arms out, circle small to large; add punches for cardio.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card upper">
+            <h3>Pike Push-Ups</h3>
+            <p>In downward dog, bend elbows to lower head toward floor.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card upper">
+            <h3>Diamond Push-Ups</h3>
+            <p>Hands in diamond shape under chest for triceps emphasis.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card upper">
+            <h3>Shoulder Taps in Plank</h3>
+            <p>From plank, tap opposite shoulder without rocking hips.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card upper">
+            <h3>Floor Tricep Dips into Press</h3>
+            <p>From seated, dip elbows back, then press up into a handstand push-up attempt (scale to pike).</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card upper">
+            <h3>Arm Pulses in Plank</h3>
+            <p>From plank, pulse arms forward/back like swimming; builds shoulder endurance.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+    </div>
+
+    <div class="category">
+        <h2 class="core">Core & Stability Focus (13 Exercises)</h2>
+        <div class="exercise-card core">
+            <h3>Plank (Standard or Side)</h3>
+            <p>Hold forearm plank; add leg lifts or rotations for variation.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card core">
+            <h3>Mountain Climbers</h3>
+            <p>From plank, drive knees to chest alternately at high speed.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card core">
+            <h3>Bicycle Crunches</h3>
+            <p>Lie back, pedal legs while twisting elbows to opposite knees.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card core">
+            <h3>Russian Twists</h3>
+            <p>Seated, lean back slightly, twist torso side to side (add clap).</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card core">
+            <h3>Windscreen Wipers</h3>
+            <p>Lie on back, legs up at 90°, swing side to side like wipers.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card core">
+            <h3>Leg Raises</h3>
+            <p>Lie back, lift straight legs up and lower slowly without arching back.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card core">
+            <h3>Breakdancers</h3>
+            <p>From plank, twist one knee under to opposite elbow, alternate dynamically.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card core">
+            <h3>Plank Jacks</h3>
+            <p>In plank, jump feet out and in like jumping jacks.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card core">
+            <h3>Bird-Dog</h3>
+            <p>On all fours, extend opposite arm and leg; hold and switch.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card core">
+            <h3>Hollow Body Hold</h3>
+            <p>Lie back, lift shoulders and legs off floor into a banana shape.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card core">
+            <h3>Superman Crunches</h3>
+            <p>Face down, lift into Superman hold, then crunch elbows to knees; alternate sides.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card core">
+            <h3>Dead Bugs (Supine Hold)</h3>
+            <p>Lie on back, arms/legs up; lower opposite arm/leg slowly without arching.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card core">
+            <h3>V-Ups</h3>
+            <p>Lie on back, simultaneously lift torso and legs to touch hands to feet in a V shape.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+    </div>
+
+    <div class="category">
+        <h2 class="full">Full-Body Cardio & Power (10 Exercises)</h2>
+        <div class="exercise-card full">
+            <h3>Burpees</h3>
+            <p>Squat, jump back to plank, push-up, jump forward, explode up.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card full">
+            <h3>High Knees</h3>
+            <p>Run in place, driving knees high; add arm pumps.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card full">
+            <h3>Jumping Jacks</h3>
+            <p>Classic star jumps; modify to step side for low impact.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card full">
+            <h3>Inchworms</h3>
+            <p>From standing, hinge forward, walk hands to plank, walk feet to hands.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card full">
+            <h3>Tuck Jumps</h3>
+            <p>Jump high, tuck knees to chest; land softly.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card full">
+            <h3>Shadow Boxing</h3>
+            <p>Punch combos (jabs, hooks) with footwork for agility.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card full">
+            <h3>Star Jumps</h3>
+            <p>Jump into a star shape, arms/legs wide; great finisher.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card full">
+            <h3>Tombstone Burpee</h3>
+            <p>Standard burpee to chest-on-floor push-up, then roll or drop fully onto your back (arms out like a "tombstone" for 2-3 sec hold), roll back to prone, push up, and jump explosively. (Scale: Skip roll, just chest tap.)</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card full">
+            <h3>Sprawl Burpees</h3>
+            <p>Burpee but sprawl arms wide on floor after push-up (like a starfish), then clap hands to jump up.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+        <div class="exercise-card full">
+            <h3>Burpee Broad Jumps</h3>
+            <p>After burpee jump, add a forward broad jump; great for space-clearing circuits.</p>
+            <button class="print-btn" onclick="printCard(this)">Print Card</button>
+        </div>
+    </div>
+
+    <script>
+        function printCard(button) {
+            const card = button.closest('.exercise-card');
+            const originalContent = document.body.innerHTML;
+            document.body.innerHTML = `
+                <h1>Armageddon Exercise Card</h1>
+                ${card.outerHTML}
+            `;
+            window.print();
+            document.body.innerHTML = originalContent;
+            location.reload(); // Refresh to restore full page
+        }
+    </script>
+</body>
+</html>
