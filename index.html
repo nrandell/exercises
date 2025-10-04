@@ -60,9 +60,9 @@
         .print-btn:hover {
             background: #2c3e50;
         }
-        #printAll {
-            display: block;
-            margin: 20px auto;
+        #previewCards, #printAll {
+            display: inline-block;
+            margin: 10px;
             background: #e74c3c;
             color: white;
             border: none;
@@ -71,8 +71,166 @@
             cursor: pointer;
             font-size: 16px;
         }
+        #previewCards {
+            background: #3498db;
+        }
+        #previewCards:hover {
+            background: #2980b9;
+        }
         #printAll:hover {
             background: #c0392b;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.95);
+            overflow: hidden;
+        }
+        .modal-content {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .close-btn {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 1001;
+        }
+        .close-btn:hover {
+            color: #ccc;
+        }
+        .preview-container {
+            position: relative;
+            width: 90%;
+            max-width: 900px;
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #previewCardContainer {
+            background: white;
+            width: 100%;
+            aspect-ratio: 29.7 / 21;
+            max-height: 70vh;
+            position: relative;
+            box-sizing: border-box;
+        }
+        .preview-card {
+            width: 100%;
+            height: 100%;
+            border: 10px solid;
+            box-sizing: border-box;
+            position: relative;
+            background: white;
+        }
+        .preview-card.lower { border-color: #27ae60; }
+        .preview-card.upper { border-color: #3498db; }
+        .preview-card.core { border-color: #e74c3c; }
+        .preview-card.full { border-color: #f39c12; }
+        .preview-title {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 90%;
+            text-align: center;
+        }
+        .preview-title h3 {
+            font-size: clamp(24px, 6vw, 72px);
+            margin: 0;
+            color: #333;
+            font-weight: bold;
+        }
+        .preview-description {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90%;
+            text-align: center;
+        }
+        .preview-description p {
+            font-size: clamp(12px, 2vw, 22px);
+            margin: 0;
+            color: #333;
+            line-height: 1.3;
+        }
+        .nav-btn {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.3);
+            color: white;
+            border: none;
+            font-size: 48px;
+            padding: 10px 20px;
+            cursor: pointer;
+            z-index: 1001;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .nav-btn:hover {
+            background: rgba(255, 255, 255, 0.5);
+        }
+        .prev-btn {
+            left: -60px;
+        }
+        .next-btn {
+            right: -60px;
+        }
+        .card-counter {
+            color: white;
+            font-size: 18px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .preview-container {
+                width: 95%;
+            }
+            .nav-btn {
+                font-size: 36px;
+                padding: 5px 15px;
+            }
+            .prev-btn {
+                left: -50px;
+            }
+            .next-btn {
+                right: -50px;
+            }
+            .close-btn {
+                font-size: 30px;
+                top: 10px;
+                right: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .nav-btn {
+                position: fixed;
+                bottom: 20px;
+            }
+            .prev-btn {
+                left: 20px;
+            }
+            .next-btn {
+                right: 20px;
+            }
         }
         @media print {
             @page {
@@ -133,7 +291,10 @@
 <body>
     <h1>Armageddon VIIT Exercises</h1>
     <p style="text-align: center;">Color-coded by body area. Click "Print Card" on any exercise to print just that one as a full A4 sheet with large fonts and colored border for lamination and room display.</p>
-    <button id="printAll" onclick="printAll()">Print All Cards</button>
+    <div style="text-align: center;">
+        <button id="previewCards" onclick="showPreview()">Preview Cards</button>
+        <button id="printAll" onclick="printAll()">Print All Cards</button>
+    </div>
 
     <div class="category">
         <h2 class="lower">Lower Body Focus (12 Exercises)</h2>
@@ -376,6 +537,19 @@
         </div>
     </div>
 
+    <!-- Preview Modal -->
+    <div id="previewModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closePreview()">&times;</span>
+            <div class="preview-container">
+                <button class="nav-btn prev-btn" onclick="prevCard()">&lsaquo;</button>
+                <div id="previewCardContainer"></div>
+                <button class="nav-btn next-btn" onclick="nextCard()">&rsaquo;</button>
+            </div>
+            <div class="card-counter" id="cardCounter"></div>
+        </div>
+    </div>
+
     <script>
         function printCard(button) {
             const card = button.closest('.exercise-card');
@@ -388,9 +562,9 @@
                 <head>
                     <style>
                         @page { size: A4 landscape; margin: 0; }
-                        body { 
-                            font-family: Arial, sans-serif; 
-                            margin: 0; 
+                        body {
+                            font-family: Arial, sans-serif;
+                            margin: 0;
                             padding: 0;
                             background: white;
                         }
@@ -398,7 +572,7 @@
                             width: 29.7cm; /* Landscape A4 width */
                             height: 21cm; /* Landscape A4 height */
                             box-sizing: border-box;
-                            border: 5px solid;
+                            border: 10px solid;
                             margin: 0;
                             position: relative;
                             overflow: hidden; /* Enforce single page, clip any overflow */
@@ -407,51 +581,44 @@
                         .print-page.upper { border-color: #3498db; }
                         .print-page.core { border-color: #e74c3c; }
                         .print-page.full { border-color: #f39c12; }
-                        .content {
+                        .title {
                             position: absolute;
-                            width: 100%;
-                            height: 50%;
-                            display: flex;
-                            flex-direction: column;
-                            justify-content: center;
-                            align-items: center;
-                            padding: 20px;
-                            box-sizing: border-box;
+                            top: 50%;
+                            left: 50%;
+                            transform: translate(-50%, -50%);
+                            width: 90%;
                             text-align: center;
                         }
-                        .top {
-                            top: 0;
-                        }
-                        .bottom {
-                            bottom: 0;
-                            transform: rotate(180deg);
-                        }
-                        .content h3 { 
-                            font-size: 72pt; 
-                            margin: 0 0 10px 0; 
-                            color: #333; 
+                        .title h3 {
+                            font-size: 72pt;
+                            margin: 0;
+                            color: #333;
                             font-weight: bold;
                         }
-                        .content p { 
-                            font-size: 22pt; 
-                            margin: 0; 
-                            color: #333; 
+                        .description {
+                            position: absolute;
+                            bottom: 40px;
+                            left: 50%;
+                            transform: translateX(-50%);
+                            width: 90%;
+                            text-align: center;
+                        }
+                        .description p {
+                            font-size: 22pt;
+                            margin: 0;
+                            color: #333;
                             line-height: 1.3;
                             word-wrap: break-word;
                             hyphens: auto;
-                            max-height: 100%;
-                            overflow: hidden;
                         }
                     </style>
                 </head>
                 <body>
                     <div class="print-page ${categoryClass}">
-                        <div class="content top">
+                        <div class="title">
                             <h3>${title}</h3>
-                            <p>${desc}</p>
                         </div>
-                        <div class="content bottom">
-                            <h3>${title}</h3>
+                        <div class="description">
                             <p>${desc}</p>
                         </div>
                     </div>
@@ -473,9 +640,9 @@
                 <head>
                     <style>
                         @page { size: A4 landscape; margin: 0; }
-                        body { 
-                            font-family: Arial, sans-serif; 
-                            margin: 0; 
+                        body {
+                            font-family: Arial, sans-serif;
+                            margin: 0;
                             padding: 0;
                             background: white;
                         }
@@ -483,7 +650,7 @@
                             width: 29.7cm; /* Landscape A4 width */
                             height: 21cm; /* Landscape A4 height */
                             box-sizing: border-box;
-                            border: 5px solid;
+                            border: 10px solid;
                             margin: 0;
                             position: relative;
                             overflow: hidden; /* Enforce single page, clip any overflow */
@@ -493,40 +660,35 @@
                         .print-page.upper { border-color: #3498db; }
                         .print-page.core { border-color: #e74c3c; }
                         .print-page.full { border-color: #f39c12; }
-                        .content {
+                        .title {
                             position: absolute;
-                            width: 100%;
-                            height: 50%;
-                            display: flex;
-                            flex-direction: column;
-                            justify-content: center;
-                            align-items: center;
-                            padding: 20px;
-                            box-sizing: border-box;
+                            top: 50%;
+                            left: 50%;
+                            transform: translate(-50%, -50%);
+                            width: 90%;
                             text-align: center;
                         }
-                        .top {
-                            top: 0;
-                        }
-                        .bottom {
-                            bottom: 0;
-                            transform: rotate(180deg);
-                        }
-                        .content h3 { 
-                            font-size: 72pt; 
-                            margin: 0 0 10px 0; 
-                            color: #333; 
+                        .title h3 {
+                            font-size: 72pt;
+                            margin: 0;
+                            color: #333;
                             font-weight: bold;
                         }
-                        .content p { 
-                            font-size: 22pt; 
-                            margin: 0; 
-                            color: #333; 
+                        .description {
+                            position: absolute;
+                            bottom: 40px;
+                            left: 50%;
+                            transform: translateX(-50%);
+                            width: 90%;
+                            text-align: center;
+                        }
+                        .description p {
+                            font-size: 22pt;
+                            margin: 0;
+                            color: #333;
                             line-height: 1.3;
                             word-wrap: break-word;
                             hyphens: auto;
-                            max-height: 100%;
-                            overflow: hidden;
                         }
                     </style>
                 </head>
@@ -538,12 +700,10 @@
                 const desc = card.querySelector('p').textContent;
                 printContent += `
                     <div class="print-page ${categoryClass}">
-                        <div class="content top">
+                        <div class="title">
                             <h3>${title}</h3>
-                            <p>${desc}</p>
                         </div>
-                        <div class="content bottom">
-                            <h3>${title}</h3>
+                        <div class="description">
                             <p>${desc}</p>
                         </div>
                     </div>
@@ -559,6 +719,100 @@
             printWindow.print();
             printWindow.onafterprint = () => printWindow.close();
         }
+
+        // Preview functionality
+        let currentCardIndex = 0;
+        let allCards = [];
+
+        function showPreview() {
+            const cards = document.querySelectorAll('.exercise-card');
+            allCards = Array.from(cards).map(card => ({
+                title: card.querySelector('h3').textContent,
+                description: card.querySelector('p').textContent,
+                category: card.className.split(' ').find(cls => ['lower', 'upper', 'core', 'full'].includes(cls))
+            }));
+
+            currentCardIndex = 0;
+            document.getElementById('previewModal').style.display = 'block';
+            renderPreviewCard();
+
+            // Prevent body scrolling when modal is open
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closePreview() {
+            document.getElementById('previewModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        function renderPreviewCard() {
+            const card = allCards[currentCardIndex];
+            const container = document.getElementById('previewCardContainer');
+
+            container.innerHTML = `
+                <div class="preview-card ${card.category}">
+                    <div class="preview-title">
+                        <h3>${card.title}</h3>
+                    </div>
+                    <div class="preview-description">
+                        <p>${card.description}</p>
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('cardCounter').textContent =
+                `Card ${currentCardIndex + 1} of ${allCards.length}`;
+        }
+
+        function nextCard() {
+            currentCardIndex = (currentCardIndex + 1) % allCards.length;
+            renderPreviewCard();
+        }
+
+        function prevCard() {
+            currentCardIndex = (currentCardIndex - 1 + allCards.length) % allCards.length;
+            renderPreviewCard();
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            const modal = document.getElementById('previewModal');
+            if (modal.style.display === 'block') {
+                if (e.key === 'ArrowRight') nextCard();
+                if (e.key === 'ArrowLeft') prevCard();
+                if (e.key === 'Escape') closePreview();
+            }
+        });
+
+        // Touch/swipe support for mobile
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        document.getElementById('previewModal').addEventListener('touchstart', function(e) {
+            touchStartX = e.changedTouches[0].screenX;
+        });
+
+        document.getElementById('previewModal').addEventListener('touchend', function(e) {
+            touchEndX = e.changedTouches[0].screenX;
+            handleSwipe();
+        });
+
+        function handleSwipe() {
+            const swipeThreshold = 50;
+            if (touchEndX < touchStartX - swipeThreshold) {
+                nextCard(); // Swipe left
+            }
+            if (touchEndX > touchStartX + swipeThreshold) {
+                prevCard(); // Swipe right
+            }
+        }
+
+        // Close modal when clicking outside the card
+        document.getElementById('previewModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closePreview();
+            }
+        });
     </script>
 </body>
 </html>
