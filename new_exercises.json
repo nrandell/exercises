@@ -1,0 +1,102 @@
+[
+    {
+        "title": "Mountain Climbers",
+        "description": "A high-intensity movement that involves more than one major muscle group. It's a great...",
+        "category": "core"
+    },
+    {
+        "title": "Burpees",
+        "description": "A full-body exercise that targets multiple muscle groups at once. Burpees are a staple of HIIT...",
+        "category": "full"
+    },
+    {
+        "title": "Jump lunges",
+        "description": "A plyometric exercise that can be used as part of a HIIT workout or as a finisher exercise.",
+        "category": "lower"
+    },
+    {
+        "title": "Squat jump",
+        "description": "A high-intensity interval training (HIIT) exercise that combines the benefits of squats and...",
+        "category": "lower"
+    },
+    {
+        "title": "Jumping jack",
+        "description": "A classic cardio workout that targets the whole body. It can be used as a warm-up, HIIT...",
+        "category": "full"
+    },
+    {
+        "title": "Pushups",
+        "description": "It's an effective exercise for building upper body strength, muscular endurance, and stability.",
+        "category": "upper"
+    },
+    {
+        "title": "High knees",
+        "description": "High knees are a high-intensity interval training (HIIT) exercise that engages the core and bur...",
+        "category": "full"
+    },
+    {
+        "title": "High plank",
+        "description": "It's a low-level cardio exercise that engages a wide range of muscles, which gets your heart...",
+        "category": "core"
+    },
+    {
+        "title": "Russian twists",
+        "description": "A core exercise that strengthens and tones the oblique muscles. It's also effective for burnin...",
+        "category": "core"
+    },
+    {
+        "title": "Kettlebell swings",
+        "description": "A full-body exercise that combines strength and...",
+        "category": "full"
+    },
+    {
+        "title": "Bicycle crunches",
+        "description": "A high-intensity interval training (HIIT) exercise that targets the core muscles.",
+        "category": "core"
+    },
+    {
+        "title": "Box jumps",
+        "description": "A high-intensity exercise that improves cardiovascular endurance, builds muscle, and...",
+        "category": "lower"
+    },
+    {
+        "title": "Sprint",
+        "description": "Sprints are a high-intensity interval training (HIIT) exercise that involves short bursts of...",
+        "category": "full"
+    },
+    {
+        "title": "Squat thrust",
+        "description": "",
+        "category": "full"
+    },
+    {
+        "title": "Bent-over row",
+        "description": "",
+        "category": "upper"
+    },
+    {
+        "title": "Burpee",
+        "description": "Burpees are a high-intensity interval training (HIIT) exercise that targets multiple muscle...",
+        "category": "full"
+    },
+    {
+        "title": "Butt kicks",
+        "description": "A great exercise for burning calories and improving cardiovascular endurance.",
+        "category": "full"
+    },
+    {
+        "title": "Plank jacks",
+        "description": "A cardio exercise that combines the core-strengthening benefits of the plank with the...",
+        "category": "core"
+    },
+    {
+        "title": "Broad jumps",
+        "description": "",
+        "category": "lower"
+    },
+    {
+        "title": "Rowing machine",
+        "description": "",
+        "category": "full"
+    }
+]

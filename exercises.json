@@ -1,0 +1,227 @@
+[
+  {
+    "title": "Plyometric Squats",
+    "description": "Squat down, explode up into a jump; land softly. (Scale: Regular squats.)",
+    "category": "lower"
+  },
+  {
+    "title": "Lunge into Good Mornings",
+    "description": "Step into a lunge, then hinge at hips for a good morning; alternate legs.",
+    "category": "lower"
+  },
+  {
+    "title": "Curtsy Lunges",
+    "description": "Cross one leg behind the other into a lunge; add jumps for plyo version.",
+    "category": "lower"
+  },
+  {
+    "title": "Running Squats",
+    "description": "Squat low, then drive knees up alternately like running in place.",
+    "category": "lower"
+  },
+  {
+    "title": "Plyometric Lunges",
+    "description": "Jump-switch lunges mid-air; keep core tight.",
+    "category": "lower"
+  },
+  {
+    "title": "Isometric Squat with Prisoner Side Bends",
+    "description": "Hold a deep squat (hands behind head), bend side to side at the torso.",
+    "category": "lower"
+  },
+  {
+    "title": "Squat Jumps",
+    "description": "Explosive squat with a high jump; focus on soft landings.",
+    "category": "lower"
+  },
+  {
+    "title": "Walking Lunges",
+    "description": "Step forward into lunges, alternating legs across the floor.",
+    "category": "lower"
+  },
+  {
+    "title": "Reverse Lunges",
+    "description": "Step back into a lunge; great for balance and glutes.",
+    "category": "lower"
+  },
+  {
+    "title": "Wall Sit (Isometric Hold)",
+    "description": "Back against wall in squat position; hold and pulse if advanced.",
+    "category": "lower"
+  },
+  {
+    "title": "Running Squats",
+    "description": "Squat low, then alternate driving one knee high like a sprint; switch legs mid-move for speed.",
+    "category": "lower"
+  },
+  {
+    "title": "Squat Pulses into Jumps",
+    "description": "Hold a deep squat and pulse up/down 3-5 times, then explode into a jump; repeat.",
+    "category": "lower"
+  },
+  {
+    "title": "Plyometric Wide/Narrow Push-Ups",
+    "description": "Alternate wide-grip and close-grip push-ups with a clap or hop at the top.",
+    "category": "upper"
+  },
+  {
+    "title": "Walkouts into Shoulder/Knee Taps",
+    "description": "From standing, walk hands out to plank, tap opposite shoulder or knee; walk back.",
+    "category": "upper"
+  },
+  {
+    "title": "Tricep Dips (Floor Variation)",
+    "description": "Hands behind on floor, dip hips down; elevate feet for intensity.",
+    "category": "upper"
+  },
+  {
+    "title": "Superman Crunches",
+    "description": "Lie face down, lift arms/legs like Superman, then crunch elbows to knees.",
+    "category": "upper"
+  },
+  {
+    "title": "Arm Circles (Forward/Backward)",
+    "description": "Extend arms out, circle small to large; add punches for cardio.",
+    "category": "upper"
+  },
+  {
+    "title": "Pike Push-Ups",
+    "description": "In downward dog, bend elbows to lower head toward floor.",
+    "category": "upper"
+  },
+  {
+    "title": "Diamond Push-Ups",
+    "description": "Hands in diamond shape under chest for triceps emphasis.",
+    "category": "upper"
+  },
+  {
+    "title": "Shoulder Taps in Plank",
+    "description": "From plank, tap opposite shoulder without rocking hips.",
+    "category": "upper"
+  },
+  {
+    "title": "Floor Tricep Dips into Press",
+    "description": "From seated, dip elbows back, then press up into a handstand push-up attempt (scale to pike).",
+    "category": "upper"
+  },
+  {
+    "title": "Arm Pulses in Plank",
+    "description": "From plank, pulse arms forward/back like swimming; builds shoulder endurance.",
+    "category": "upper"
+  },
+  {
+    "title": "Plank (Standard or Side)",
+    "description": "Hold forearm plank; add leg lifts or rotations for variation.",
+    "category": "core"
+  },
+  {
+    "title": "Mountain Climbers",
+    "description": "From plank, drive knees to chest alternately at high speed.",
+    "category": "core"
+  },
+  {
+    "title": "Bicycle Crunches",
+    "description": "Lie back, pedal legs while twisting elbows to opposite knees.",
+    "category": "core"
+  },
+  {
+    "title": "Russian Twists",
+    "description": "Seated, lean back slightly, twist torso side to side (add clap).",
+    "category": "core"
+  },
+  {
+    "title": "Windscreen Wipers",
+    "description": "Lie on back, legs up at 90°, swing side to side like wipers.",
+    "category": "core"
+  },
+  {
+    "title": "Leg Raises",
+    "description": "Lie back, lift straight legs up and lower slowly without arching back.",
+    "category": "core"
+  },
+  {
+    "title": "Breakdancers",
+    "description": "From plank, twist one knee under to opposite elbow, alternate dynamically.",
+    "category": "core"
+  },
+  {
+    "title": "Plank Jacks",
+    "description": "In plank, jump feet out and in like jumping jacks.",
+    "category": "core"
+  },
+  {
+    "title": "Bird-Dog",
+    "description": "On all fours, extend opposite arm and leg; hold and switch.",
+    "category": "core"
+  },
+  {
+    "title": "Hollow Body Hold",
+    "description": "Lie back, lift shoulders and legs off floor into a banana shape.",
+    "category": "core"
+  },
+  {
+    "title": "Superman Crunches",
+    "description": "Face down, lift into Superman hold, then crunch elbows to knees; alternate sides.",
+    "category": "core"
+  },
+  {
+    "title": "Dead Bugs (Supine Hold)",
+    "description": "Lie on back, arms/legs up; lower opposite arm/leg slowly without arching.",
+    "category": "core"
+  },
+  {
+    "title": "V-Ups",
+    "description": "Lie on back, simultaneously lift torso and legs to touch hands to feet in a V shape.",
+    "category": "core"
+  },
+  {
+    "title": "Burpees",
+    "description": "Squat, jump back to plank, push-up, jump forward, explode up.",
+    "category": "full"
+  },
+  {
+    "title": "High Knees",
+    "description": "Run in place, driving knees high; add arm pumps.",
+    "category": "full"
+  },
+  {
+    "title": "Jumping Jacks",
+    "description": "Classic star jumps; modify to step side for low impact.",
+    "category": "full"
+  },
+  {
+    "title": "Inchworms",
+    "description": "From standing, hinge forward, walk hands to plank, walk feet to hands.",
+    "category": "full"
+  },
+  {
+    "title": "Tuck Jumps",
+    "description": "Jump high, tuck knees to chest; land softly.",
+    "category": "full"
+  },
+  {
+    "title": "Shadow Boxing",
+    "description": "Punch combos (jabs, hooks) with footwork for agility.",
+    "category": "full"
+  },
+  {
+    "title": "Star Jumps",
+    "description": "Jump into a star shape, arms/legs wide; great finisher.",
+    "category": "full"
+  },
+  {
+    "title": "Tombstone Burpee",
+    "description": "Standard burpee to chest-on-floor push-up, then roll or drop fully onto your back (arms out like a \"tombstone\" for 2-3 sec hold), roll back to prone, push up, and jump explosively. (Scale: Skip roll, just chest tap.)",
+    "category": "full"
+  },
+  {
+    "title": "Sprawl Burpees",
+    "description": "Burpee but sprawl arms wide on floor after push-up (like a starfish), then clap hands to jump up.",
+    "category": "full"
+  },
+  {
+    "title": "Burpee Broad Jumps",
+    "description": "After burpee jump, add a forward broad jump; great for space-clearing circuits.",
+    "category": "full"
+  }
+]
