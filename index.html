@@ -266,7 +266,6 @@
           padding: 20px;
           box-shadow: none;
           box-sizing: border-box;
-          border: 5px solid; /* Border will be set via JS for color */
           page-break-after: always;
           display: block !important;
         }
@@ -317,7 +316,7 @@
     </div>
 
     <div id="exercisesContainer">
-      <p style="text-align: center; color: #666;">Loading exercises...</p>
+      <p style="text-align: center; color: #666">Loading exercises...</p>
     </div>
 
     <!-- Preview Modal -->
@@ -347,24 +346,24 @@
       const categoryConfig = {
         lower: {
           title: "Lower Body Focus",
-          class: "lower"
+          class: "lower",
         },
         upper: {
           title: "Upper Body Focus",
-          class: "upper"
+          class: "upper",
         },
         core: {
           title: "Core & Stability Focus",
-          class: "core"
+          class: "core",
         },
         full: {
           title: "Full-Body Cardio & Power",
-          class: "full"
+          class: "full",
         },
         cardio: {
           title: "Cardio & HIIT",
-          class: "cardio"
-        }
+          class: "cardio",
+        },
       };
 
       // Load exercises from JSON
@@ -378,7 +377,7 @@
           renderExercises();
         } catch (error) {
           console.error("Error loading exercises:", error);
-          document.getElementById("exercisesContainer").innerHTML = 
+          document.getElementById("exercisesContainer").innerHTML =
             '<p style="text-align: center; color: #e74c3c;">Error loading exercises. Please refresh the page.</p>';
         }
       }
@@ -390,15 +389,15 @@
           upper: [],
           core: [],
           full: [],
-          cardio: []
+          cardio: [],
         };
-        
-        exercisesData.forEach(exercise => {
+
+        exercisesData.forEach((exercise) => {
           if (grouped[exercise.category]) {
             grouped[exercise.category].push(exercise);
           }
         });
-        
+
         return grouped;
       }
 
@@ -406,30 +405,32 @@
       function renderExercises() {
         const container = document.getElementById("exercisesContainer");
         const grouped = groupExercisesByCategory();
-        
+
         container.innerHTML = "";
-        
+
         // Render each category in order
         const categoryOrder = ["lower", "upper", "core", "full", "cardio"];
-        
-        categoryOrder.forEach(category => {
+
+        categoryOrder.forEach((category) => {
           const exercises = grouped[category];
           if (exercises.length === 0) return;
-          
+
           const categoryDiv = document.createElement("div");
           categoryDiv.className = "category";
-          
+
           const config = categoryConfig[category];
           const header = document.createElement("h2");
           header.className = config.class;
-          header.textContent = `${config.title} (${exercises.length} Exercise${exercises.length !== 1 ? 's' : ''})`;
+          header.textContent = `${config.title} (${exercises.length} Exercise${
+            exercises.length !== 1 ? "s" : ""
+          })`;
           categoryDiv.appendChild(header);
-          
-          exercises.forEach(exercise => {
+
+          exercises.forEach((exercise) => {
             const card = createExerciseCard(exercise);
             categoryDiv.appendChild(card);
           });
-          
+
           container.appendChild(categoryDiv);
         });
       }
@@ -438,21 +439,21 @@
       function createExerciseCard(exercise) {
         const card = document.createElement("div");
         card.className = `exercise-card ${exercise.category}`;
-        
+
         const title = document.createElement("h3");
         title.textContent = exercise.title;
         card.appendChild(title);
-        
+
         const description = document.createElement("p");
         description.textContent = exercise.description;
         card.appendChild(description);
-        
+
         const printBtn = document.createElement("button");
         printBtn.className = "print-btn";
         printBtn.textContent = "Print Card";
         printBtn.onclick = () => printCard(printBtn);
         card.appendChild(printBtn);
-        
+
         return card;
       }
 
@@ -460,7 +461,9 @@
         const card = button.closest(".exercise-card");
         const categoryClass = card.className
           .split(" ")
-          .find((cls) => ["lower", "upper", "core", "full", "cardio"].includes(cls));
+          .find((cls) =>
+            ["lower", "upper", "core", "full", "cardio"].includes(cls)
+          );
         const title = card.querySelector("h3").textContent;
         const desc = card.querySelector("p").textContent;
         const printContent = `
@@ -557,17 +560,11 @@
                             width: 29.7cm; /* Landscape A4 width */
                             height: 21cm; /* Landscape A4 height */
                             box-sizing: border-box;
-                            border: 10px solid;
                             margin: 0;
                             position: relative;
                             overflow: hidden; /* Enforce single page, clip any overflow */
                             page-break-after: always;
                         }
-                        .print-page.lower { border-color: #27ae60; }
-                        .print-page.upper { border-color: #3498db; }
-                        .print-page.core { border-color: #e74c3c; }
-                        .print-page.full { border-color: #f39c12; }
-                        .print-page.cardio { border-color: #9b59b6; }
                         .title {
                             position: absolute;
                             top: 50%;
@@ -605,7 +602,9 @@
         cards.forEach((card) => {
           const categoryClass = card.className
             .split(" ")
-            .find((cls) => ["lower", "upper", "core", "full", "cardio"].includes(cls));
+            .find((cls) =>
+              ["lower", "upper", "core", "full", "cardio"].includes(cls)
+            );
           const title = card.querySelector("h3").textContent;
           const desc = card.querySelector("p").textContent;
           printContent += `
@@ -638,7 +637,9 @@
           description: card.querySelector("p").textContent,
           category: card.className
             .split(" ")
-            .find((cls) => ["lower", "upper", "core", "full", "cardio"].includes(cls)),
+            .find((cls) =>
+              ["lower", "upper", "core", "full", "cardio"].includes(cls)
+            ),
         }));
 
         currentCardIndex = 0;
@@ -732,7 +733,7 @@
         });
 
       // Initialize on page load
-      document.addEventListener("DOMContentLoaded", function() {
+      document.addEventListener("DOMContentLoaded", function () {
         loadExercises();
       });
     </script>
