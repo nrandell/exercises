@@ -223,5 +223,215 @@
     "title": "Burpee Broad Jumps",
     "description": "After burpee jump, add a forward broad jump; great for space-clearing circuits.",
     "category": "full"
+  },
+  {
+    "title": "High Knees",
+    "description": "Run in place, driving knees high toward chest; add arm pumps for intensity. Great for warming up or HIIT intervals.",
+    "category": "cardio"
+  },
+  {
+    "title": "Jumping Jacks",
+    "description": "Classic star jumps; jump feet wide while raising arms overhead, then return. Modify to step side for low impact.",
+    "category": "cardio"
+  },
+  {
+    "title": "Tuck Jumps",
+    "description": "Jump high, tuck knees to chest at peak; land softly and immediately repeat. Explosive plyometric movement.",
+    "category": "cardio"
+  },
+  {
+    "title": "Star Jumps",
+    "description": "Jump into a star shape with arms and legs spread wide; great finisher exercise for maximum heart rate.",
+    "category": "cardio"
+  },
+  {
+    "title": "Shadow Boxing",
+    "description": "Punch combos (jabs, hooks, uppercuts) with footwork for agility and full-body cardio engagement.",
+    "category": "cardio"
+  },
+  {
+    "title": "Butt Kicks",
+    "description": "Run in place, kicking heels toward glutes; great for warming up hamstrings and improving cardiovascular endurance.",
+    "category": "cardio"
+  },
+  {
+    "title": "Sprint in Place",
+    "description": "High-intensity running in place with maximum effort; drive knees high and pump arms for full-body engagement.",
+    "category": "cardio"
+  },
+  {
+    "title": "Mountain Climbers",
+    "description": "From plank, drive knees to chest alternately at high speed. High-intensity movement targeting core and cardio.",
+    "category": "cardio"
+  },
+  {
+    "title": "Plank Jacks",
+    "description": "In plank position, jump feet out and in like jumping jacks. Combines core strength with cardiovascular challenge.",
+    "category": "cardio"
+  },
+  {
+    "title": "Squat Jumps",
+    "description": "Explosive squat with a high jump; focus on soft landings and immediate repetition for plyometric power.",
+    "category": "cardio"
+  },
+  {
+    "title": "Jump Lunges",
+    "description": "Plyometric exercise jumping between lunge positions; switch legs mid-air. Great for HIIT intervals and leg power.",
+    "category": "cardio"
+  },
+  {
+    "title": "Box Jumps (Simulated)",
+    "description": "Jump as if onto a box, landing softly with knees bent; step down and repeat. Simulate height for intensity.",
+    "category": "cardio"
+  },
+  {
+    "title": "Broad Jumps",
+    "description": "Jump forward as far as possible, landing softly; turn around and jump back. Great for explosive power and cardio.",
+    "category": "cardio"
+  },
+  {
+    "title": "Skater Jumps",
+    "description": "Jump laterally from side to side, landing on one foot with opposite leg behind. Improves agility and cardiovascular fitness.",
+    "category": "cardio"
+  },
+  {
+    "title": "Lateral Jumps",
+    "description": "Jump side to side over an imaginary line; keep core tight and land softly. Great for agility and heart rate elevation.",
+    "category": "cardio"
+  },
+  {
+    "title": "180-Degree Jumps",
+    "description": "Jump and rotate 180 degrees in the air, landing facing opposite direction; repeat back and forth for explosive cardio.",
+    "category": "cardio"
+  },
+  {
+    "title": "A-Skips",
+    "description": "Running in place with high knee lifts and opposite arm drive; focus on quick, light foot contacts. Classic running drill.",
+    "category": "cardio"
+  },
+  {
+    "title": "B-Skips",
+    "description": "Running in place with high knee lifts, then kick leg straight out before bringing it down. Advanced running drill.",
+    "category": "cardio"
+  },
+  {
+    "title": "Carioca",
+    "description": "Lateral movement crossing one leg in front, then behind, while moving sideways. Great for agility and coordination.",
+    "category": "cardio"
+  },
+  {
+    "title": "Fast Feet",
+    "description": "Rapidly tap feet in place as fast as possible; keep on balls of feet. Simple but effective for heart rate elevation.",
+    "category": "cardio"
+  },
+  {
+    "title": "Grapevine",
+    "description": "Step sideways, crossing trailing leg in front, then behind, while moving laterally. Classic warm-up turned cardio.",
+    "category": "cardio"
+  },
+  {
+    "title": "Side Shuffles",
+    "description": "Shuffle quickly side to side in athletic stance; stay low and maintain quick foot turnover for agility cardio.",
+    "category": "cardio"
+  },
+  {
+    "title": "Heisman Shuffle",
+    "description": "Jump laterally while raising opposite knee high, alternating sides like the Heisman trophy pose. Fun agility cardio.",
+    "category": "cardio"
+  },
+  {
+    "title": "Bear Crawls",
+    "description": "Crawl forward on hands and feet with knees slightly off ground; move opposite hand and foot together. Full-body cardio.",
+    "category": "cardio"
+  },
+  {
+    "title": "Crab Walks",
+    "description": "Sit with hands behind, lift hips, and walk forward or backward on hands and feet. Unusual but effective cardio movement.",
+    "category": "cardio"
+  },
+  {
+    "title": "Single-Leg Hops",
+    "description": "Hop on one leg repeatedly, then switch; focus on soft landings and quick rebounds. Plyometric cardio challenge.",
+    "category": "cardio"
+  },
+  {
+    "title": "Double-Leg Hops",
+    "description": "Hop forward on both legs together, landing softly and immediately hopping again. Simple but intense plyometric cardio.",
+    "category": "cardio"
+  },
+  {
+    "title": "Rowing Machine (Simulated)",
+    "description": "Simulate rowing motion: squat down, pull arms back, then return. Maintain rhythm for continuous cardio movement.",
+    "category": "cardio"
+  },
+  {
+    "title": "Burpee + Commando Roll + Tuck Jump",
+    "description": "Perform a burpee, then roll over (commando style) to face opposite direction, finish with explosive tuck jump. Brutal combination.",
+    "category": "cardio"
+  },
+  {
+    "title": "Squat Jump + Push-up + Mountain Climber",
+    "description": "Explosive squat jump, drop to push-up, then 4 mountain climbers. Repeat for full-body cardio circuit.",
+    "category": "cardio"
+  },
+  {
+    "title": "Jump Lunge + Burpee + Star Jump",
+    "description": "Jump lunge (both legs), immediately drop to burpee, finish with star jump. High-intensity triple combination.",
+    "category": "cardio"
+  },
+  {
+    "title": "High Knee + Butt Kick + Jumping Jack",
+    "description": "10 high knees, 10 butt kicks, 10 jumping jacks in sequence. Continuous movement cardio combination.",
+    "category": "cardio"
+  },
+  {
+    "title": "Bear Crawl + Push-up + Broad Jump",
+    "description": "Bear crawl forward 3 steps, perform push-up, then broad jump forward. Repeat sequence for varied cardio challenge.",
+    "category": "cardio"
+  },
+  {
+    "title": "Plank Jack + Mountain Climber + Burpee",
+    "description": "4 plank jacks, 8 mountain climbers (each leg), then full burpee. Progressive intensity combination.",
+    "category": "cardio"
+  },
+  {
+    "title": "Sprint + Squat Jump + Tuck Jump",
+    "description": "Sprint in place (10 seconds), immediately into squat jump, then tuck jump. Explosive power cardio sequence.",
+    "category": "cardio"
+  },
+  {
+    "title": "Lateral Jump + Burpee + Star Jump",
+    "description": "Lateral jump left, lateral jump right, drop to burpee, finish with star jump. Multi-directional cardio combo.",
+    "category": "cardio"
+  },
+  {
+    "title": "Skater Jump + Squat Jump + Tuck Jump",
+    "description": "Skater jump left, skater jump right, squat jump, then tuck jump. Plyometric power combination.",
+    "category": "cardio"
+  },
+  {
+    "title": "Mountain Climber + Plank Jack + Burpee",
+    "description": "8 mountain climbers (each leg), 4 plank jacks, then full burpee. Core-focused cardio combination.",
+    "category": "cardio"
+  },
+  {
+    "title": "High Knee + Jump Lunge + Burpee",
+    "description": "10 high knees, jump lunge (both legs), immediately into burpee. Lower body focused cardio sequence.",
+    "category": "cardio"
+  },
+  {
+    "title": "Tuck Jump + Star Jump + Burpee",
+    "description": "Tuck jump, star jump, then burpee. Triple jump combination for maximum explosive power and cardio.",
+    "category": "cardio"
+  },
+  {
+    "title": "Bear Crawl + Crab Walk + Broad Jump",
+    "description": "Bear crawl forward 4 steps, crab walk back 4 steps, then broad jump forward. Unusual movement combo.",
+    "category": "cardio"
+  },
+  {
+    "title": "Sprint + Lateral Jump + Tuck Jump",
+    "description": "Sprint in place (5 seconds), lateral jump left and right, finish with tuck jump. Speed and power combination.",
+    "category": "cardio"
   }
 ]

@@ -38,6 +38,9 @@
       .full {
         background-color: #f39c12;
       } /* Orange for Full-Body */
+      .cardio {
+        background-color: #9b59b6;
+      } /* Purple for Cardio */
       .exercise-card {
         background: white;
         border-radius: 8px;
@@ -279,6 +282,9 @@
         .exercise-card.full {
           border-color: #f39c12;
         }
+        .exercise-card.cardio {
+          border-color: #9b59b6;
+        }
         .exercise-card h3 {
           font-size: 36pt;
           text-align: center;
@@ -354,6 +360,10 @@
         full: {
           title: "Full-Body Cardio & Power",
           class: "full"
+        },
+        cardio: {
+          title: "Cardio & HIIT",
+          class: "cardio"
         }
       };
 
@@ -379,7 +389,8 @@
           lower: [],
           upper: [],
           core: [],
-          full: []
+          full: [],
+          cardio: []
         };
         
         exercisesData.forEach(exercise => {
@@ -399,7 +410,7 @@
         container.innerHTML = "";
         
         // Render each category in order
-        const categoryOrder = ["lower", "upper", "core", "full"];
+        const categoryOrder = ["lower", "upper", "core", "full", "cardio"];
         
         categoryOrder.forEach(category => {
           const exercises = grouped[category];
@@ -449,7 +460,7 @@
         const card = button.closest(".exercise-card");
         const categoryClass = card.className
           .split(" ")
-          .find((cls) => ["lower", "upper", "core", "full"].includes(cls));
+          .find((cls) => ["lower", "upper", "core", "full", "cardio"].includes(cls));
         const title = card.querySelector("h3").textContent;
         const desc = card.querySelector("p").textContent;
         const printContent = `
@@ -556,6 +567,7 @@
                         .print-page.upper { border-color: #3498db; }
                         .print-page.core { border-color: #e74c3c; }
                         .print-page.full { border-color: #f39c12; }
+                        .print-page.cardio { border-color: #9b59b6; }
                         .title {
                             position: absolute;
                             top: 50%;
@@ -593,7 +605,7 @@
         cards.forEach((card) => {
           const categoryClass = card.className
             .split(" ")
-            .find((cls) => ["lower", "upper", "core", "full"].includes(cls));
+            .find((cls) => ["lower", "upper", "core", "full", "cardio"].includes(cls));
           const title = card.querySelector("h3").textContent;
           const desc = card.querySelector("p").textContent;
           printContent += `
@@ -626,7 +638,7 @@
           description: card.querySelector("p").textContent,
           category: card.className
             .split(" ")
-            .find((cls) => ["lower", "upper", "core", "full"].includes(cls)),
+            .find((cls) => ["lower", "upper", "core", "full", "cardio"].includes(cls)),
         }));
 
         currentCardIndex = 0;
